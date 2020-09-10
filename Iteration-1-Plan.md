@@ -13,7 +13,7 @@
 All tasks should be recorded on [Project Board for Iteration 1](https://github.com/keyboard2543/ku-polls/projects/1).
 
 1. Create a task board on Github for this iteration, and enter tasks.
-2. Create a polls application with Question and Choice model classes (Tutorial part 2).
+2. Create a polls application with `Question` and `Choice` model classes (Tutorial part 2).
 3. Design the UI and navigation. We need:
     * home page (index) displays a list of poll questions with links to each question
     * question detail page displays poll question and list of choices with a way of selecting a choice
@@ -21,8 +21,8 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 4. Implement the view for home page and start of question detail page (Tutorial part 3)
 5. Implement a web form for question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
 6. Write Unit Tests (Tutorial part 5)
-    * test that question is not displayed before starting date (pub_date)
-    * test that question is displayed after the pub_date
+    * test that question is not displayed before starting date (`pub_date`)
+    * test that question is displayed after the `pub_date`
     * test that index page displays correctly even if no poll questions available
     * test that "votes" are counted correctly - this is not in the tutorial
 7. Add CSS styling (Tutorial part 6)
@@ -35,4 +35,4 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 3. All navigation links work correctly.
 4. Application has some CSS styling and text is easy to read.
 5. Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
-6. All code committed to Github on iteration1 branch and merged into master.
+6. All code committed to Github on `iteration1` branch and merged into `master`.
